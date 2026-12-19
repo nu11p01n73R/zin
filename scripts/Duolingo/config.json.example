@@ -1,5 +1,6 @@
 {
   "cookie": "",
   "authorization": "Bearer ",
-  "user_id": ""
+  "user_id": "",
+  "body": {}
 }

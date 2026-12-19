@@ -22,6 +22,20 @@ import duolingo_words as dw  # noqa: E402
 USER_ID = "12345"
 TOKEN = "test-token"
 COOKIE = "jwt_token=abc; lang=en"
+BODY = {
+    "lastTotalLexemeCount": 5,
+    "progressedSkills": [
+        {"finishedLevels": 1, "finishedSessions": 2, "skillId": {"id": "skill-1"}},
+    ],
+}
+
+
+def config(**overrides):
+    """A valid config, with keys replaced or (when None) removed."""
+    values = {"cookie": COOKIE, "authorization": f"Bearer {TOKEN}",
+              "user_id": USER_ID, "body": BODY}
+    values.update(overrides)
+    return {k: v for k, v in values.items() if v is not None}
 
 
 def lexeme(text, *translations):
@@ -92,16 +106,15 @@ class LoadConfigTest(TempDirTest):
             self.assertIn(message, str(cm.exception))
 
     def test_valid_config(self):
-        path = self.write_config(
-            {"cookie": f" {COOKIE} ", "authorization": f"Bearer {TOKEN}", "user_id": USER_ID})
-        self.assertEqual(dw.load_config(path), (COOKIE, TOKEN, USER_ID))
+        path = self.write_config(config(cookie=f" {COOKIE} "))
+        self.assertEqual(dw.load_config(path), (COOKIE, TOKEN, USER_ID, BODY))
 
     def test_bearer_prefix_is_optional(self):
-        path = self.write_config({"cookie": COOKIE, "authorization": TOKEN, "user_id": USER_ID})
+        path = self.write_config(config(authorization=TOKEN))
         self.assertEqual(dw.load_config(path)[1], TOKEN)
 
     def test_numeric_user_id_is_accepted(self):
-        path = self.write_config({"cookie": COOKIE, "authorization": TOKEN, "user_id": 12345})
+        path = self.write_config(config(user_id=12345))
         self.assertEqual(dw.load_config(path)[2], "12345")
 
     def test_missing_file(self):
@@ -116,22 +129,31 @@ class LoadConfigTest(TempDirTest):
         self.assert_fails("[1, 2]", "must hold a JSON object")
 
     def test_missing_user_id(self):
-        self.assert_fails({"cookie": COOKIE, "authorization": TOKEN}, "user_id is missing")
+        self.assert_fails(config(user_id=None), "user_id is missing")
 
     def test_user_id_not_digits(self):
-        self.assert_fails({"cookie": COOKIE, "authorization": TOKEN, "user_id": "12x"},
-                          "user_id must contain digits only")
+        self.assert_fails(config(user_id="12x"), "user_id must contain digits only")
 
     def test_user_id_wrong_type(self):
-        self.assert_fails({"cookie": COOKIE, "authorization": TOKEN, "user_id": True},
-                          "user_id must be a string")
+        self.assert_fails(config(user_id=True), "user_id must be a string")
+
+    def test_missing_body(self):
+        self.assert_fails(config(body=None), "body is missing")
+
+    def test_body_as_string_is_rejected(self):
+        self.assert_fails(config(body=json.dumps(BODY)), "body must be a JSON object")
+
+    def test_body_without_progressed_skills(self):
+        self.assert_fails(config(body={"lastTotalLexemeCount": 5}),
+                          "body needs progressedSkills")
 
     def test_example_file_lists_every_problem(self):
         example = os.path.join(os.path.dirname(dw.__file__), "config.json.example")
         with self.assertRaises(SystemExit) as cm:
             dw.load_config(example)
         for message in ("cookie is empty", "user_id is empty",
-                        "authorization has no token after 'Bearer'"):
+                        "authorization has no token after 'Bearer'",
+                        "body needs progressedSkills"):
             self.assertIn(message, str(cm.exception))
 
 
@@ -186,14 +208,14 @@ class EndToEndTest(TempDirTest):
         return out
 
     def test_fetches_every_page_and_writes_csv(self):
-        out = self.run_main({"cookie": COOKIE, "authorization": f"Bearer {TOKEN}",
-                             "user_id": USER_ID})
+        out = self.run_main(config())
         self.assertEqual([r["start"] for r in FakeDuolingo.requests], [0, 2, 4])
         for r in FakeDuolingo.requests:
             self.assertEqual(r["path"],
                              f"/2017-06-30/users/{USER_ID}/courses/nl-NL/en/learned-lexemes")
             self.assertEqual(r["authorization"], f"Bearer {TOKEN}")
             self.assertEqual(r["cookie"], COOKIE)
+            self.assertEqual(r["body"], BODY)  # sent unchanged on every page
         with open(out, encoding="utf-8") as f:
             self.assertEqual(f.read(), 'zus,sister\nvader,father\n'
                                        '"dank u wel","thanks, thank you"\n'
@@ -201,13 +223,13 @@ class EndToEndTest(TempDirTest):
 
     def test_bad_config_sends_no_request(self):
         with self.assertRaises(SystemExit):
-            self.run_main({"cookie": COOKIE, "authorization": TOKEN})
+            self.run_main(config(user_id=None))
         self.assertEqual(FakeDuolingo.requests, [])
         self.assertFalse(os.path.exists(self.path("duolingo.csv")))
 
     def test_rejected_token_exits_with_message(self):
         with self.assertRaises(SystemExit) as cm:
-            self.run_main({"cookie": COOKIE, "authorization": "wrong", "user_id": USER_ID})
+            self.run_main(config(authorization="wrong"))
         self.assertIn("401", str(cm.exception))
         self.assertFalse(os.path.exists(self.path("duolingo.csv")))
 
