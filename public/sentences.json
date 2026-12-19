@@ -1,1293 +1,1384 @@
 {
-  "generatedAt": "2026-10-25T22:47:33Z",
-  "wordCount": 185,
+  "generatedAt": "2026-12-19T15:04:17Z",
+  "wordCount": 549,
   "cards": [
     {
       "id": "c001",
-      "nl": "Ik ben twintig.",
-      "en": "I am twenty.",
-      "tip": "Use 'ik ben' + a number to give your age.",
+      "nl": "Hoi, hoe gaat het?",
+      "en": "Hi, how is it going?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c002",
-      "nl": "Ik ben de leraar.",
-      "en": "I am the teacher.",
+      "nl": "Goed, dank je wel.",
+      "en": "Good, thank you.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c003",
-      "nl": "Ik ben blij.",
-      "en": "I am happy.",
-      "tip": "",
+      "nl": "Goedemorgen, meneer.",
+      "en": "Good morning, sir.",
+      "tip": "Use 'meneer' and 'mevrouw' to address people politely.",
       "newWords": []
     },
     {
       "id": "c004",
-      "nl": "Ben jij de dokter?",
-      "en": "Are you the doctor?",
-      "tip": "In a question, the verb comes first: Ben jij ...?",
+      "nl": "Goedenavond, mevrouw.",
+      "en": "Good evening, madam.",
+      "tip": "Greetings: goedemorgen, goedendag, goedenavond.",
       "newWords": []
     },
     {
       "id": "c005",
-      "nl": "Ben je blij?",
-      "en": "Are you happy?",
-      "tip": "'je' is the short, unstressed form of 'jij'.",
+      "nl": "Het spijt me.",
+      "en": "I am sorry.",
+      "tip": "Fixed phrase: 'het spijt me' means 'I am sorry'.",
       "newWords": []
     },
     {
       "id": "c006",
-      "nl": "Ben jij oud?",
-      "en": "Are you old?",
+      "nl": "Pardon, waar is het station?",
+      "en": "Excuse me, where is the station?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c007",
-      "nl": "Hoe heet de dokter?",
-      "en": "What is the doctor called?",
-      "tip": "Heet is for one person. Hoe heet ...? asks for a name.",
+      "nl": "Dank u wel, mevrouw.",
+      "en": "Thank you, madam.",
+      "tip": "'Dank u wel' is the polite form of 'dank je wel'.",
       "newWords": []
     },
     {
       "id": "c008",
-      "nl": "Hoe heet je?",
-      "en": "What is your name?",
-      "tip": "",
+      "nl": "Welterusten, kinderen!",
+      "en": "Good night, children!",
+      "tip": "Say 'welterusten' when someone goes to sleep.",
       "newWords": []
     },
     {
       "id": "c009",
-      "nl": "Hoe heet u?",
-      "en": "What is your name? (formal)",
-      "tip": "'u' is the polite form of 'you'.",
+      "nl": "Tot ziens, meneer!",
+      "en": "Goodbye, sir!",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c010",
-      "nl": "Hoe heet de leraar?",
-      "en": "What is the teacher called?",
+      "nl": "Oké, tot morgen!",
+      "en": "Okay, see you tomorrow!",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c011",
-      "nl": "Hoe heet de winkel?",
-      "en": "What is the shop called?",
-      "tip": "",
+      "nl": "Ik heb honger.",
+      "en": "I am hungry.",
+      "tip": "Dutch says 'I have hunger': ik heb honger.",
       "newWords": []
     },
     {
       "id": "c012",
-      "nl": "Wij zijn blij.",
-      "en": "We are happy.",
-      "tip": "Zijn is used for wij, jullie and zij (they).",
+      "nl": "Heb jij dorst?",
+      "en": "Are you thirsty?",
+      "tip": "Yes/no questions start with the verb.",
       "newWords": []
     },
     {
       "id": "c013",
-      "nl": "Zij zijn jong.",
-      "en": "They are young.",
-      "tip": "",
+      "nl": "Wij hebben geen honger.",
+      "en": "We are not hungry.",
+      "tip": "Use 'geen' before a noun, not 'niet'.",
       "newWords": []
     },
     {
       "id": "c014",
-      "nl": "Jullie zijn leuk.",
-      "en": "You (all) are nice.",
-      "tip": "'jullie' means 'you' for two or more people.",
+      "nl": "Het is koud buiten.",
+      "en": "It is cold outside.",
+      "tip": "'Het is' + adjective talks about the weather.",
       "newWords": []
     },
     {
       "id": "c015",
-      "nl": "We zijn oud.",
-      "en": "We are old.",
-      "tip": "",
+      "nl": "De kat is zwart.",
+      "en": "The cat is black.",
+      "tip": "Colours after 'is' take no -e: de kat is zwart.",
       "newWords": []
     },
     {
       "id": "c016",
-      "nl": "Ze zijn slecht.",
-      "en": "They are bad.",
+      "nl": "De hond is groot en bruin.",
+      "en": "The dog is big and brown.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c017",
-      "nl": "De man en de vrouw zijn oud.",
-      "en": "The man and the woman are old.",
-      "tip": "Two nouns joined by en take zijn.",
+      "nl": "Het paard is wit.",
+      "en": "The horse is white.",
+      "tip": "'Paard' is a het-word: het paard.",
       "newWords": []
     },
     {
       "id": "c018",
-      "nl": "De jongen en het meisje zijn jong.",
-      "en": "The boy and the girl are young.",
-      "tip": "'het meisje' is a het-word.",
+      "nl": "Mijn moeder is lief.",
+      "en": "My mother is sweet.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c019",
-      "nl": "De dokter en de leraar zijn blij.",
-      "en": "The doctor and the teacher are happy.",
+      "nl": "Is jouw vader oud?",
+      "en": "Is your father old?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c020",
-      "nl": "De bakker en de slager zijn goed.",
-      "en": "The baker and the butcher are good.",
+      "nl": "Ben jij de leraar?",
+      "en": "Are you the teacher?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c021",
-      "nl": "De kapper en de ober zijn leuk.",
-      "en": "The hairdresser and the waiter are nice.",
+      "nl": "Nee, ik ben de student.",
+      "en": "No, I am the student.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c022",
-      "nl": "De boer en de visser zijn oud.",
-      "en": "The farmer and the fisherman are old.",
-      "tip": "",
+      "nl": "Bent u de dokter?",
+      "en": "Are you the doctor?",
+      "tip": "'U' is the polite 'you'. Use it with 'bent'.",
       "newWords": []
     },
     {
       "id": "c023",
-      "nl": "De agent en de politieman zijn blij.",
-      "en": "The police officer and the policeman are happy.",
-      "tip": "",
+      "nl": "Zij is mijn zus.",
+      "en": "She is my sister.",
+      "tip": "'Zij' (she) is the stressed form of 'ze'.",
       "newWords": []
     },
     {
       "id": "c024",
-      "nl": "De student en de leerling zijn jong.",
-      "en": "The student and the pupil are young.",
-      "tip": "Zijn stays the same after two nouns.",
+      "nl": "Hij is mijn broer.",
+      "en": "He is my brother.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c025",
-      "nl": "De directeur en de baas zijn goed.",
-      "en": "The director and the boss are good.",
-      "tip": "",
+      "nl": "Wij zijn familie.",
+      "en": "We are family.",
+      "tip": "'Familie' is the wider family. 'Gezin' is parents and children.",
       "newWords": []
     },
     {
       "id": "c026",
-      "nl": "De verkoper en de boekhouder zijn leuk.",
-      "en": "The salesman and the accountant are nice.",
-      "tip": "",
+      "nl": "Jullie zijn mijn kinderen.",
+      "en": "You (all) are my children.",
+      "tip": "'Jullie' means you (all). It takes the plural verb: jullie zijn.",
       "newWords": []
     },
     {
       "id": "c027",
-      "nl": "De advocaat en de premier zijn oud.",
-      "en": "The lawyer and the prime minister are old.",
-      "tip": "",
+      "nl": "Zijn de kinderen buiten?",
+      "en": "Are the children outside?",
+      "tip": "Yes/no questions start with the verb: zijn de kinderen...?",
       "newWords": []
     },
     {
       "id": "c028",
-      "nl": "Dat zijn de dokter en de leraar.",
-      "en": "Those are the doctor and the teacher.",
-      "tip": "Use 'dit' or 'dat' + 'zijn' to point at two or more things.",
-      "newWords": []
-    },
-    {
-      "id": "c029",
-      "nl": "Dit zijn de bus en de tram.",
-      "en": "These are the bus and the tram.",
+      "nl": "Ja, ze zijn bij het zwembad.",
+      "en": "Yes, they are at the swimming pool.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c029",
+      "nl": "Waar is de bibliotheek?",
+      "en": "Where is the library?",
+      "tip": "Question words come first, then the verb: waar is...?",
+      "newWords": []
+    },
+    {
       "id": "c030",
-      "nl": "Dat zijn de apotheek en de bibliotheek.",
-      "en": "Those are the pharmacy and the library.",
+      "nl": "De supermarkt is naast de bakker.",
+      "en": "The supermarket is next to the baker.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c031",
-      "nl": "Dat zijn het station en de halte.",
-      "en": "Those are the station and the stop.",
-      "tip": "'het station' is a het-word.",
-      "newWords": []
-    },
-    {
-      "id": "c032",
-      "nl": "Dit zijn het huis en de winkel.",
-      "en": "These are the house and the shop.",
+      "nl": "Het station is links.",
+      "en": "The station is on the left.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c032",
+      "nl": "Het ziekenhuis is rechts.",
+      "en": "The hospital is on the right.",
+      "tip": "'Ziekenhuis' is a het-word, like most words ending in -huis.",
+      "newWords": []
+    },
+    {
       "id": "c033",
-      "nl": "Dat zijn de trein en de boot.",
-      "en": "Those are the train and the boat.",
+      "nl": "De apotheek is tussen de winkel en de school.",
+      "en": "The pharmacy is between the shop and the school.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c034",
-      "nl": "Dit zijn de school en de universiteit.",
-      "en": "These are the school and the university.",
-      "tip": "",
+      "nl": "De kat is onder de tafel.",
+      "en": "The cat is under the table.",
+      "tip": "Place words: onder, op, in, naast, achter, tussen.",
       "newWords": []
     },
     {
       "id": "c035",
-      "nl": "Wie zijn zij?",
-      "en": "Who are they?",
-      "tip": "Wie zijn ...? asks about more than one person.",
+      "nl": "De hond is achter het huis.",
+      "en": "The dog is behind the house.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c036",
-      "nl": "Wie zijn jullie?",
-      "en": "Who are you (all)?",
+      "nl": "Het boek is op de tafel.",
+      "en": "The book is on the table.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c037",
-      "nl": "Wie ben jij?",
-      "en": "Who are you?",
-      "tip": "After a question word, the verb comes next: Wie ben jij?",
-      "newWords": []
-    },
-    {
-      "id": "c038",
-      "nl": "Wat ben jij?",
-      "en": "What are you?",
-      "tip": "Wat ben jij? asks for a job.",
-      "newWords": []
-    },
-    {
-      "id": "c039",
-      "nl": "Waar ben je?",
-      "en": "Where are you?",
-      "tip": "Question word first, then the verb: Waar ben je?",
-      "newWords": []
-    },
-    {
-      "id": "c040",
-      "nl": "Waar ben jij, hier of daar?",
-      "en": "Where are you, here or there?",
+      "nl": "De muis is in de tas.",
+      "en": "The mouse is in the bag.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c038",
+      "nl": "Wie is de man?",
+      "en": "Who is the man?",
+      "tip": "'Wie' asks about people. 'Wat' asks about things.",
+      "newWords": []
+    },
+    {
+      "id": "c039",
+      "nl": "Wat is jouw naam?",
+      "en": "What is your name?",
+      "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c040",
+      "nl": "Hoe heet jij?",
+      "en": "What is your name?",
+      "tip": "'Hoe heet jij?' literally means 'How are you called?'.",
+      "newWords": []
+    },
+    {
       "id": "c041",
-      "nl": "Waar zijn de tram en de metro?",
-      "en": "Where are the tram and the metro?",
+      "nl": "Hoe oud is het kind?",
+      "en": "How old is the child?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c042",
-      "nl": "Waar zijn het ziekenhuis en het zwembad?",
-      "en": "Where are the hospital and the swimming pool?",
-      "tip": "'het ziekenhuis' and 'het zwembad' are het-words.",
+      "nl": "Het meisje is tien.",
+      "en": "The girl is ten.",
+      "tip": "'Meisje' is a het-word: het meisje.",
       "newWords": []
     },
     {
       "id": "c043",
-      "nl": "Waarom ben jij blij?",
-      "en": "Why are you happy?",
+      "nl": "De baby is klein.",
+      "en": "The baby is small.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c044",
-      "nl": "Waarom zijn wij hier?",
-      "en": "Why are we here?",
+      "nl": "Hoe laat is het?",
+      "en": "What time is it?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c045",
-      "nl": "Wanneer zijn jullie hier?",
-      "en": "When are you (all) here?",
-      "tip": "",
+      "nl": "Het is half vier.",
+      "en": "It is half past three.",
+      "tip": "'Half vier' means half past three: half an hour before four.",
       "newWords": []
     },
     {
       "id": "c046",
-      "nl": "Ja, ik ben blij.",
-      "en": "Yes, I am happy.",
-      "tip": "",
+      "nl": "Het is twee uur.",
+      "en": "It is two o'clock.",
+      "tip": "Full hours: 'twee uur' means two o'clock.",
       "newWords": []
     },
     {
       "id": "c047",
-      "nl": "Nee, ik ben niet blij.",
-      "en": "No, I am not happy.",
-      "tip": "Niet comes after the verb and before the adjective.",
+      "nl": "Om tien uur ben ik op kantoor.",
+      "en": "At ten o'clock I am at the office.",
+      "tip": "Verb second: after 'om tien uur' the verb comes before the subject.",
       "newWords": []
     },
     {
       "id": "c048",
-      "nl": "Nee, wij zijn niet oud.",
-      "en": "No, we are not old.",
+      "nl": "Wanneer is het ontbijt?",
+      "en": "When is breakfast?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c049",
-      "nl": "Ja, zij zijn wel jong.",
-      "en": "Yes, they really are young.",
-      "tip": "Wel stresses that something is true.",
+      "nl": "Het avondeten is om zeven uur.",
+      "en": "Dinner is at seven o'clock.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c050",
-      "nl": "Ik ben niet de baas.",
-      "en": "I am not the boss.",
-      "tip": "Here 'niet' comes before 'de baas'.",
+      "nl": "Morgen is het zaterdag.",
+      "en": "Tomorrow it is Saturday.",
+      "tip": "Verb second: after 'morgen' the verb comes before the subject.",
       "newWords": []
     },
     {
       "id": "c051",
-      "nl": "Misschien ben ik daar.",
-      "en": "Maybe I am there.",
-      "tip": "After misschien, the verb stays second: ben ik.",
+      "nl": "Is het nu winter?",
+      "en": "Is it winter now?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c052",
-      "nl": "Morgen zijn wij hier.",
-      "en": "Tomorrow we are here.",
-      "tip": "After morgen, the verb comes next.",
+      "nl": "In de zomer is het warm.",
+      "en": "In summer it is warm.",
+      "tip": "Verb second: after 'in de zomer' the verb comes before 'het'.",
       "newWords": []
     },
     {
       "id": "c053",
-      "nl": "Zij zijn daar, links.",
-      "en": "They are there, on the left.",
+      "nl": "In de herfst is het donker.",
+      "en": "In autumn it is dark.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c054",
-      "nl": "Wij zijn hier, rechts.",
-      "en": "We are here, on the right.",
+      "nl": "Welke dag is het?",
+      "en": "Which day is it?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c055",
-      "nl": "De bakker en de slager zijn links.",
-      "en": "The baker and the butcher are on the left.",
-      "tip": "",
+      "nl": "Op maandag gaan wij naar school.",
+      "en": "On Monday we go to school.",
+      "tip": "Verb second: after 'op maandag' comes the verb.",
       "newWords": []
     },
     {
       "id": "c056",
-      "nl": "Welke man en welke vrouw zijn oud?",
-      "en": "Which man and which woman are old?",
-      "tip": "",
+      "nl": "Twee en drie is vijf.",
+      "en": "Two and three is five.",
+      "tip": "In sums, Dutch uses 'is': twee en drie is vijf.",
       "newWords": []
     },
     {
       "id": "c057",
-      "nl": "Goedemorgen, ik ben de leraar.",
-      "en": "Good morning, I am the teacher.",
-      "tip": "'goedemorgen' = good morning. 'morgen' alone can also mean 'tomorrow'.",
-      "newWords": []
-    },
-    {
-      "id": "c058",
-      "nl": "Hallo, ik ben de student.",
-      "en": "Hello, I am the student.",
+      "nl": "Mijn huis is klein, maar mooi.",
+      "en": "My house is small, but beautiful.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c058",
+      "nl": "Ons huis is oud.",
+      "en": "Our house is old.",
+      "tip": "Use 'ons' with het-words and 'onze' with de-words.",
+      "newWords": []
+    },
+    {
       "id": "c059",
-      "nl": "Goedendag, hoe heet u?",
-      "en": "Good day, what is your name?",
-      "tip": "Use 'u' to be polite to a stranger.",
+      "nl": "Onze hond is oud.",
+      "en": "Our dog is old.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c060",
-      "nl": "Hoi, ben je de verkoper?",
-      "en": "Hi, are you the salesman?",
+      "nl": "Hun kat is zwart en wit.",
+      "en": "Their cat is black and white.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c061",
-      "nl": "Goedenavond, wij zijn de ober en de kapper.",
-      "en": "Good evening, we are the waiter and the hairdresser.",
+      "nl": "Is dat jouw tas?",
+      "en": "Is that your bag?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c062",
-      "nl": "Wij eten brood met kaas.",
-      "en": "We eat bread with cheese.",
-      "tip": "",
+      "nl": "Nee, dat is haar tas.",
+      "en": "No, that is her bag.",
+      "tip": "'Haar' can mean 'her': haar tas = her bag.",
       "newWords": []
     },
     {
       "id": "c063",
-      "nl": "Jullie eten een boterham met hagelslag.",
-      "en": "You (all) eat a slice of bread with chocolate sprinkles.",
+      "nl": "De soep is lekker.",
+      "en": "The soup is tasty.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c064",
-      "nl": "Eten jullie vlees?",
-      "en": "Do you (all) eat meat?",
-      "tip": "Put the verb first to ask a yes/no question.",
+      "nl": "De wijn is duur.",
+      "en": "The wine is expensive.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c065",
-      "nl": "Ja, wij eten vlees.",
-      "en": "Yes, we eat meat.",
+      "nl": "Het brood is vers.",
+      "en": "The bread is fresh.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c066",
-      "nl": "Wij eten een kroket.",
-      "en": "We eat a croquette.",
+      "nl": "Het glas is leeg.",
+      "en": "The glass is empty.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c067",
-      "nl": "Zij eten een frikandel met friet.",
-      "en": "They eat a frikandel with fries.",
+      "nl": "De trein is snel.",
+      "en": "The train is fast.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c068",
-      "nl": "Eten zij een stroopwafel?",
-      "en": "Are they eating a stroopwafel?",
-      "tip": "Yes/no questions start with the verb.",
+      "nl": "De bus is langzaam.",
+      "en": "The bus is slow.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c069",
-      "nl": "De man en de vrouw eten een pannenkoek.",
-      "en": "The man and the woman eat a pancake.",
+      "nl": "De straat is lang.",
+      "en": "The street is long.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c070",
-      "nl": "Wij eten kip met friet.",
-      "en": "We eat chicken with fries.",
+      "nl": "Dat is belangrijk.",
+      "en": "That is important.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c071",
-      "nl": "Jullie eten groente en fruit.",
-      "en": "You (all) eat vegetables and fruit.",
-      "tip": "'en' joins two words: groente en fruit.",
+      "nl": "Nederlands is moeilijk.",
+      "en": "Dutch is difficult.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c072",
-      "nl": "Zij eten de groente niet.",
-      "en": "They do not eat the vegetables.",
-      "tip": "'niet' comes after an object with 'de' or 'het': de groente niet.",
+      "nl": "Engels is makkelijk.",
+      "en": "English is easy.",
+      "tip": "Language names start with a capital: Engels, Nederlands.",
       "newWords": []
     },
     {
       "id": "c073",
-      "nl": "Wij eten niet.",
-      "en": "We do not eat.",
-      "tip": "Niet goes at the end when it negates the verb.",
+      "nl": "De jas is groen.",
+      "en": "The coat is green.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c074",
-      "nl": "Eten wij vlees of kip?",
-      "en": "Do we eat meat or chicken?",
-      "tip": "'of' means 'or'.",
+      "nl": "De jurk is rood.",
+      "en": "The dress is red.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c075",
-      "nl": "Wij eten snoep, behalve drop.",
-      "en": "We eat sweets, except liquorice.",
-      "tip": "'behalve' means 'except'.",
+      "nl": "Mijn broek is blauw.",
+      "en": "My trousers are blue.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c076",
-      "nl": "Zij eten drop en snoep.",
-      "en": "They eat licorice and candy.",
+      "nl": "De hoed is grijs.",
+      "en": "The hat is gray.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c077",
-      "nl": "Wat eten jullie?",
-      "en": "What do you (all) eat?",
-      "tip": "After a question word the verb stays second.",
+      "nl": "De vlag van Nederland is rood, wit en blauw.",
+      "en": "The flag of the Netherlands is red, white and blue.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c078",
-      "nl": "Waar eten wij morgen?",
-      "en": "Where do we eat tomorrow?",
+      "nl": "België is klein.",
+      "en": "Belgium is small.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c079",
-      "nl": "Wanneer eten zij?",
-      "en": "When do they eat?",
+      "nl": "Is de olifant zwaar?",
+      "en": "Is the elephant heavy?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c080",
-      "nl": "Waarom eten jullie het vlees niet?",
-      "en": "Why do you (all) not eat the meat?",
-      "tip": "",
+      "nl": "Ja, de olifant is groot en sterk.",
+      "en": "Yes, the elephant is big and strong.",
+      "tip": "Answer a yes/no question with 'ja' or 'nee' first.",
       "newWords": []
     },
     {
       "id": "c081",
-      "nl": "Welke kaas eten wij?",
-      "en": "Which cheese do we eat?",
+      "nl": "Het konijn is wit en zacht.",
+      "en": "The rabbit is white and soft.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c082",
-      "nl": "Morgen eten wij een pannenkoek.",
-      "en": "Tomorrow we eat a pancake.",
-      "tip": "After morgen the verb stays second, so the subject follows it.",
+      "nl": "Olifanten zijn groot.",
+      "en": "Elephants are big.",
+      "tip": "Many plurals end in -en: olifant, olifanten.",
       "newWords": []
     },
     {
       "id": "c083",
-      "nl": "Hier eten wij friet.",
-      "en": "Here we eat fries.",
-      "tip": "Verb second: after 'hier' the verb comes before the subject.",
+      "nl": "Iedereen is hier.",
+      "en": "Everyone is here.",
+      "tip": "'Iedereen' (everyone) takes a singular verb: iedereen is.",
       "newWords": []
     },
     {
       "id": "c084",
-      "nl": "Daar eten zij een kroket.",
-      "en": "There they eat a croquette.",
+      "nl": "Is daar iemand?",
+      "en": "Is someone there?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c085",
-      "nl": "Wij drinken koffie.",
-      "en": "We drink coffee.",
+      "nl": "Ik heb een hond.",
+      "en": "I have a dog.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c086",
-      "nl": "Zij drinken thee met melk.",
-      "en": "They drink tea with milk.",
-      "tip": "",
+      "nl": "Heb jij een kat?",
+      "en": "Do you have a cat?",
+      "tip": "With 'jij' after the verb, there is no -t: heb jij.",
       "newWords": []
     },
     {
       "id": "c087",
-      "nl": "Jullie drinken water.",
-      "en": "You (all) drink water.",
-      "tip": "",
+      "nl": "Zij heeft twee katten.",
+      "en": "She has two cats.",
+      "tip": "'Kat' doubles the t in the plural: katten.",
       "newWords": []
     },
     {
       "id": "c088",
-      "nl": "Drinken jullie bier of wijn?",
-      "en": "Do you (all) drink beer or wine?",
-      "tip": "'het bier' is a het-word, 'de wijn' is a de-word.",
+      "nl": "Hij heeft geen huisdier.",
+      "en": "He has no pet.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c089",
-      "nl": "Ja, wij drinken bier.",
-      "en": "Yes, we drink beer.",
+      "nl": "Wij hebben drie kinderen.",
+      "en": "We have three children.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c090",
-      "nl": "Nee, zij drinken de wijn niet.",
-      "en": "No, they do not drink the wine.",
+      "nl": "Hebben jullie een auto?",
+      "en": "Do you (all) have a car?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c091",
-      "nl": "Wij drinken de koffie niet.",
-      "en": "We do not drink the coffee.",
-      "tip": "",
+      "nl": "U heeft een mooi huis.",
+      "en": "You have a beautiful house.",
+      "tip": "After 'een', an adjective with a het-word has no -e: een mooi huis.",
       "newWords": []
     },
     {
       "id": "c092",
-      "nl": "Wat drinken zij?",
-      "en": "What do they drink?",
-      "tip": "",
+      "nl": "Hebt u een tas?",
+      "en": "Do you have a bag?",
+      "tip": "With 'u' you can say 'hebt' or 'heeft'.",
       "newWords": []
     },
     {
       "id": "c093",
-      "nl": "Waar drinken wij koffie?",
-      "en": "Where do we drink coffee?",
+      "nl": "Het kind heeft een klein konijn.",
+      "en": "The child has a small rabbit.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c094",
-      "nl": "Wanneer drinken jullie thee?",
-      "en": "When do you (all) drink tea?",
-      "tip": "",
+      "nl": "De boer heeft koeien en varkens.",
+      "en": "The farmer has cows and pigs.",
+      "tip": "Plurals: koe → koeien, varken → varkens.",
       "newWords": []
     },
     {
       "id": "c095",
-      "nl": "Wij drinken koffie, maar zij drinken thee.",
-      "en": "We drink coffee, but they drink tea.",
-      "tip": "Maar keeps normal main-clause word order.",
+      "nl": "Mijn vader heeft een grote fiets.",
+      "en": "My father has a big bike.",
+      "tip": "With a de-word the adjective gets -e: een grote fiets.",
       "newWords": []
     },
     {
       "id": "c096",
-      "nl": "Wij roken niet.",
-      "en": "We do not smoke.",
-      "tip": "'niet' comes after the verb.",
+      "nl": "Ik heb een kleine tas.",
+      "en": "I have a small bag.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c097",
-      "nl": "Zij roken hier niet.",
-      "en": "They do not smoke here.",
+      "nl": "Zij hebben een groot huis.",
+      "en": "They have a big house.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c098",
-      "nl": "Roken jullie?",
-      "en": "Do you (all) smoke?",
+      "nl": "Heeft de jongen een broer?",
+      "en": "Does the boy have a brother?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c099",
-      "nl": "Nee, wij roken niet.",
-      "en": "No, we do not smoke.",
+      "nl": "Ja, hij heeft een broer en een zus.",
+      "en": "Yes, he has a brother and a sister.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c100",
-      "nl": "Waarom roken jullie?",
-      "en": "Why do you (all) smoke?",
+      "nl": "Ik heb een vraag.",
+      "en": "I have a question.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c101",
-      "nl": "Wij hebben een auto.",
-      "en": "We have a car.",
-      "tip": "'hebben' = to have, with wij, zij and jullie.",
-      "newWords": []
-    },
-    {
-      "id": "c102",
-      "nl": "Zij hebben een vraag.",
-      "en": "They have a question.",
+      "nl": "Wie heeft het antwoord?",
+      "en": "Who has the answer?",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c102",
+      "nl": "Hoeveel boeken heb jij?",
+      "en": "How many books do you have?",
+      "tip": "'Hoeveel' (how many) comes first, then the verb.",
+      "newWords": []
+    },
+    {
       "id": "c103",
-      "nl": "Hebben jullie een fiets?",
-      "en": "Do you (all) have a bike?",
+      "nl": "Wij hebben weinig melk.",
+      "en": "We have little milk.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c104",
-      "nl": "Wij hebben hier een winkel.",
-      "en": "We have a shop here.",
+      "nl": "Hebben we genoeg brood?",
+      "en": "Do we have enough bread?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c105",
-      "nl": "Zij hebben daar een huis.",
-      "en": "They have a house there.",
-      "tip": "Verb second: zij hebben, then the other words.",
+      "nl": "Ik eet een appel.",
+      "en": "I am eating an apple.",
+      "tip": "Dutch has one present tense: 'ik eet' is 'I eat' and 'I am eating'.",
       "newWords": []
     },
     {
       "id": "c106",
-      "nl": "Jullie hebben een mooi huis.",
-      "en": "You (all) have a nice house.",
-      "tip": "Before a het-word, an adjective after een takes no -e: een mooi huis.",
+      "nl": "Eet jij vlees?",
+      "en": "Do you eat meat?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c107",
-      "nl": "De man en de vrouw hebben een boot.",
-      "en": "The man and the woman have a boat.",
+      "nl": "Nee, ik eet geen vlees.",
+      "en": "No, I don't eat meat.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c108",
-      "nl": "Wat hebben jullie?",
-      "en": "What do you (all) have?",
+      "nl": "Hij eet brood met kaas.",
+      "en": "He eats bread with cheese.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c109",
-      "nl": "Wij hebben koffie, maar wij hebben de melk niet.",
-      "en": "We have coffee, but we do not have the milk.",
+      "nl": "Wij eten rijst met kip.",
+      "en": "We eat rice with chicken.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c110",
-      "nl": "Zij eten niet, want zij hebben het brood niet.",
-      "en": "They do not eat, because they do not have the bread.",
-      "tip": "Want keeps main-clause order: subject, then verb.",
+      "nl": "Eten jullie vis of pasta?",
+      "en": "Do you (all) eat fish or pasta?",
+      "tip": "'Of' means 'or'.",
       "newWords": []
     },
     {
       "id": "c111",
-      "nl": "Hebben zij pindakaas?",
-      "en": "Do they have peanut butter?",
+      "nl": "De kinderen eten aardbeien.",
+      "en": "The children are eating strawberries.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c112",
-      "nl": "Ja, zij hebben pindakaas.",
-      "en": "Yes, they have peanut butter.",
+      "nl": "Het meisje eet een banaan.",
+      "en": "The girl is eating a banana.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c113",
-      "nl": "Nee, wij hebben de hagelslag niet.",
-      "en": "No, we do not have the chocolate sprinkles.",
-      "tip": "Start the answer with 'nee' and then a normal sentence.",
+      "nl": "De beer eet vis.",
+      "en": "The bear eats fish.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c114",
-      "nl": "Welke auto hebben jullie?",
-      "en": "Which car do you (all) have?",
-      "tip": "",
+      "nl": "Ik drink koffie zonder suiker.",
+      "en": "I drink coffee without sugar.",
+      "tip": "'Zonder' means 'without'. 'Met' means 'with'.",
       "newWords": []
     },
     {
       "id": "c115",
-      "nl": "Wij hebben wel koffie.",
-      "en": "We do have coffee.",
-      "tip": "Wel stresses that something is true, the opposite of niet.",
+      "nl": "Drink jij thee met melk?",
+      "en": "Do you drink tea with milk?",
+      "tip": "With 'jij' after the verb, drop the -t: drink jij.",
       "newWords": []
     },
     {
       "id": "c116",
-      "nl": "Waar hebben zij een winkel?",
-      "en": "Where do they have a shop?",
-      "tip": "",
+      "nl": "Zij drinkt water.",
+      "en": "She drinks water.",
+      "tip": "Verb + t for hij, zij and het: zij drinkt.",
       "newWords": []
     },
     {
       "id": "c117",
-      "nl": "Wij eten wel vlees.",
-      "en": "We do eat meat.",
+      "nl": "Wij drinken sap bij het ontbijt.",
+      "en": "We drink juice at breakfast.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c118",
-      "nl": "Jullie drinken wel wijn.",
-      "en": "You (all) do drink wine.",
+      "nl": "Drinken jullie bier of wijn?",
+      "en": "Do you (all) drink beer or wine?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c119",
-      "nl": "Eten jullie friet met kroket of frikandel?",
-      "en": "Do you (all) eat fries with croquette or frikandel?",
+      "nl": "Hij drinkt geen bier.",
+      "en": "He doesn't drink beer.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c120",
-      "nl": "Daarom drinken wij thee.",
-      "en": "That is why we drink tea.",
-      "tip": "Verb second: after 'daarom' the verb comes before the subject.",
+      "nl": "De baby drinkt melk.",
+      "en": "The baby drinks milk.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c121",
-      "nl": "Wij hebben fruit en groente.",
-      "en": "We have fruit and vegetables.",
+      "nl": "Koeien drinken veel water.",
+      "en": "Cows drink a lot of water.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c122",
-      "nl": "Wij gaan met de trein.",
-      "en": "We go by train.",
-      "tip": "Use \"met\" for transport: met de trein.",
-      "newWords": []
-    },
-    {
-      "id": "c123",
-      "nl": "Zij gaan met de bus.",
-      "en": "They go by bus.",
+      "nl": "Ik wil koffie.",
+      "en": "I want coffee.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c123",
+      "nl": "Wil jij thee?",
+      "en": "Do you want tea?",
+      "tip": "'Willen': ik wil, jij wilt, but 'wil jij?' in a question.",
+      "newWords": []
+    },
+    {
       "id": "c124",
-      "nl": "Jullie gaan met de tram.",
-      "en": "You (all) go by tram.",
+      "nl": "Ik wil een boterham met pindakaas.",
+      "en": "I want a slice of bread with peanut butter.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c125",
-      "nl": "We gaan met de metro.",
-      "en": "We go by metro.",
-      "tip": "",
+      "nl": "Wilt u soep?",
+      "en": "Would you like soup?",
+      "tip": "With 'u' use 'wilt'.",
       "newWords": []
     },
     {
       "id": "c126",
-      "nl": "Ze gaan met de fiets.",
-      "en": "They go by bike.",
+      "nl": "Wij willen een pannenkoek.",
+      "en": "We want a pancake.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c127",
-      "nl": "Wij gaan met de auto.",
-      "en": "We go by car.",
+      "nl": "Het kind wil een stroopwafel.",
+      "en": "The child wants a syrup waffle.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c128",
-      "nl": "Zij gaan met de boot.",
-      "en": "They go by boat.",
-      "tip": "",
+      "nl": "Ik wil water drinken.",
+      "en": "I want to drink water.",
+      "tip": "After 'wil', the second verb goes to the end.",
       "newWords": []
     },
     {
       "id": "c129",
-      "nl": "Hoe gaan jullie?",
-      "en": "How are you (all) going?",
-      "tip": "Question word first, then the verb, then the subject.",
+      "nl": "Wil je iets eten?",
+      "en": "Do you want to eat something?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c130",
-      "nl": "Wij lopen hier.",
-      "en": "We walk here.",
-      "tip": "'lopen' = to walk.",
+      "nl": "Peper en zout, alstublieft.",
+      "en": "Pepper and salt, please.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c131",
-      "nl": "Zij lopen daar.",
-      "en": "They walk there.",
+      "nl": "Het middageten is lekker.",
+      "en": "Lunch is tasty.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c132",
-      "nl": "Jullie lopen links.",
-      "en": "You (all) walk left.",
+      "nl": "Ik eet groente bij het avondeten.",
+      "en": "I eat vegetables with dinner.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c133",
-      "nl": "We lopen rechts.",
-      "en": "We walk right.",
-      "tip": "",
+      "nl": "Tomaten zijn rood.",
+      "en": "Tomatoes are red.",
+      "tip": "Plural nouns take 'zijn': tomaten zijn rood.",
       "newWords": []
     },
     {
       "id": "c134",
-      "nl": "Waar lopen jullie?",
-      "en": "Where are you (all) walking?",
+      "nl": "Bananen zijn geel.",
+      "en": "Bananas are yellow.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c135",
-      "nl": "De man en de vrouw lopen hier.",
-      "en": "The man and the woman walk here.",
-      "tip": "Two nouns joined by \"en\" take the plural verb.",
-      "newWords": []
-    },
-    {
-      "id": "c136",
-      "nl": "De leraar en de leerling lopen daar.",
-      "en": "The teacher and the pupil walk there.",
+      "nl": "Een sinaasappel is oranje.",
+      "en": "An orange is orange.",
       "tip": "",
       "newWords": []
     },
     {
+      "id": "c136",
+      "nl": "Ik eet een ei bij het ontbijt.",
+      "en": "I eat an egg at breakfast.",
+      "tip": "'Ei' is a het-word: het ei.",
+      "newWords": []
+    },
+    {
       "id": "c137",
-      "nl": "Wij worden oud.",
-      "en": "We are getting old.",
-      "tip": "\"worden\" means \"to become\" or \"to get\".",
+      "nl": "Ik lees een boek.",
+      "en": "I am reading a book.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c138",
-      "nl": "Zij worden blij.",
-      "en": "They are becoming happy.",
+      "nl": "Leest hij de krant?",
+      "en": "Does he read the newspaper?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c139",
-      "nl": "De man en de vrouw worden oud.",
-      "en": "The man and the woman are getting old.",
+      "nl": "Mijn vader leest de krant.",
+      "en": "My father reads the newspaper.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c140",
-      "nl": "Wanneer worden wij oud?",
-      "en": "When do we get old?",
+      "nl": "Ik spreek een beetje Nederlands.",
+      "en": "I speak a little Dutch.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c141",
-      "nl": "Waarom worden jullie blij?",
-      "en": "Why are you (all) getting happy?",
-      "tip": "",
+      "nl": "Spreekt u Engels?",
+      "en": "Do you speak English?",
+      "tip": "With 'u' the verb takes -t: spreekt u?",
       "newWords": []
     },
     {
       "id": "c142",
-      "nl": "Ze worden blij omdat wij eten.",
-      "en": "They get happy because we eat.",
-      "tip": "After \"omdat\" the verb goes to the end.",
+      "nl": "Zij spreekt Nederlands en Engels.",
+      "en": "She speaks Dutch and English.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c143",
-      "nl": "Wij vragen wat.",
-      "en": "We ask something.",
-      "tip": "'wat' can also mean 'something'.",
+      "nl": "Spreek jij Nederlands?",
+      "en": "Do you speak Dutch?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c144",
-      "nl": "Zij antwoorden ja.",
-      "en": "They answer yes.",
+      "nl": "Ik schrijf mijn naam.",
+      "en": "I write my name.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c145",
-      "nl": "Jullie antwoorden nee.",
-      "en": "You (all) answer no.",
+      "nl": "Schrijft hij een boek?",
+      "en": "Is he writing a book?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c146",
-      "nl": "Wij vragen de dokter.",
-      "en": "We ask the doctor.",
+      "nl": "De kinderen schrijven en lezen op school.",
+      "en": "The children write and read at school.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c147",
-      "nl": "Wij vragen het meisje.",
-      "en": "We ask the girl.",
-      "tip": "",
+      "nl": "Het kind speelt buiten.",
+      "en": "The child plays outside.",
+      "tip": "'Kind' is a het-word: het kind. Plural: de kinderen.",
       "newWords": []
     },
     {
       "id": "c148",
-      "nl": "Hoe antwoorden jullie?",
-      "en": "How do you (all) answer?",
+      "nl": "Spelen jullie met de hond?",
+      "en": "Do you (all) play with the dog?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c149",
-      "nl": "Waarom vragen zij?",
-      "en": "Why are they asking?",
+      "nl": "De kat slaapt veel.",
+      "en": "The cat sleeps a lot.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c150",
-      "nl": "Wij antwoorden niet.",
-      "en": "We do not answer.",
-      "tip": "'niet' comes after the verb.",
+      "nl": "Slaap jij nu?",
+      "en": "Are you sleeping now?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c151",
-      "nl": "Zij vragen wat, maar wij antwoorden niet.",
-      "en": "They ask something, but we do not answer.",
-      "tip": "\"maar\" keeps normal word order.",
+      "nl": "De eenden zwemmen in het water.",
+      "en": "The ducks swim in the water.",
+      "tip": "All plurals use 'de': de eenden.",
       "newWords": []
     },
     {
       "id": "c152",
-      "nl": "Zij vragen waar wij lopen.",
-      "en": "They ask where we walk.",
-      "tip": "After a question word in a clause, the verb goes to the end.",
+      "nl": "Zwem jij in de zomer?",
+      "en": "Do you swim in summer?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c153",
-      "nl": "Wij vragen wanneer zij eten.",
-      "en": "We ask when they eat.",
+      "nl": "Ik zwem in het zwembad.",
+      "en": "I swim in the swimming pool.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c154",
-      "nl": "Wij vragen hoe jullie gaan.",
-      "en": "We ask how you (all) go.",
+      "nl": "Mijn moeder kookt soep.",
+      "en": "My mother cooks soup.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c155",
-      "nl": "Morgen gaan wij eten.",
-      "en": "Tomorrow we are going to eat.",
-      "tip": "\"gaan\" + infinitive is a near future. The verb stays second after \"morgen\".",
+      "nl": "Wie kookt het avondeten?",
+      "en": "Who cooks dinner?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c156",
-      "nl": "Dan gaan zij drinken.",
-      "en": "Then they are going to drink.",
+      "nl": "Ik kook pasta voor de kinderen.",
+      "en": "I cook pasta for the children.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c157",
-      "nl": "Misschien gaan jullie roken.",
-      "en": "Maybe you (all) are going to smoke.",
-      "tip": "",
+      "nl": "Hij loopt naar school.",
+      "en": "He walks to school.",
+      "tip": "'Naar school' has no article: to school.",
       "newWords": []
     },
     {
       "id": "c158",
-      "nl": "Daarom gaan wij lopen.",
-      "en": "That is why we are going to walk.",
+      "nl": "Loop jij naar het station?",
+      "en": "Are you walking to the station?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c159",
-      "nl": "Wij gaan eten.",
-      "en": "We are going to eat.",
-      "tip": "'gaan' + a second verb tells what you will do.",
+      "nl": "Zij draagt een rok.",
+      "en": "She is wearing a skirt.",
+      "tip": "'Dragen' means 'to wear' clothes and also 'to carry'.",
       "newWords": []
     },
     {
       "id": "c160",
-      "nl": "Zij gaan roken.",
-      "en": "They are going to smoke.",
+      "nl": "Draag jij een bril?",
+      "en": "Do you wear glasses?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c161",
-      "nl": "Jullie gaan drinken.",
-      "en": "You (all) are going to drink.",
-      "tip": "",
+      "nl": "Ik draag een jas, want het is koud.",
+      "en": "I wear a coat, because it is cold.",
+      "tip": "After 'want' the word order stays normal.",
       "newWords": []
     },
     {
       "id": "c162",
-      "nl": "Gaan jullie eten of drinken?",
-      "en": "Are you (all) going to eat or drink?",
+      "nl": "Hij draagt een trui en een broek.",
+      "en": "He wears a sweater and trousers.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c163",
-      "nl": "Tot morgen!",
-      "en": "See you tomorrow!",
-      "tip": "'tot morgen' = see you tomorrow.",
+      "nl": "Draagt de man een hoed?",
+      "en": "Is the man wearing a hat?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c164",
-      "nl": "Ja, wij gaan eten.",
-      "en": "Yes, we are going to eat.",
+      "nl": "Ik zie een vogel.",
+      "en": "I see a bird.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c165",
-      "nl": "Nee, zij gaan niet roken.",
-      "en": "No, they are not going to smoke.",
-      "tip": "'niet' comes before the second verb: niet roken.",
+      "nl": "Zie jij de olifant?",
+      "en": "Do you see the elephant?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c166",
-      "nl": "Wij gaan wel eten.",
-      "en": "We are going to eat after all.",
-      "tip": "\"wel\" is the opposite of \"niet\".",
+      "nl": "Zij ziet de koeien.",
+      "en": "She sees the cows.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c167",
-      "nl": "Wat gaan jullie drinken?",
-      "en": "What are you (all) going to drink?",
+      "nl": "Wij zien de maan.",
+      "en": "We see the moon.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c168",
-      "nl": "Waar gaan wij eten?",
-      "en": "Where are we going to eat?",
+      "nl": "Zie jij hem?",
+      "en": "Do you see him?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c169",
-      "nl": "Wanneer gaan zij roken?",
-      "en": "When are they going to smoke?",
+      "nl": "Hoor jij de hond?",
+      "en": "Do you hear the dog?",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c170",
-      "nl": "Waarom gaan jullie niet eten?",
-      "en": "Why are you (all) not going to eat?",
-      "tip": "",
+      "nl": "Ik hoor haar.",
+      "en": "I hear her.",
+      "tip": "'Haar' means 'her' and also 'hair'.",
       "newWords": []
     },
     {
       "id": "c171",
-      "nl": "Wie vragen jullie?",
-      "en": "Who are you (all) asking?",
-      "tip": "",
+      "nl": "Ik kom morgen.",
+      "en": "I am coming tomorrow.",
+      "tip": "Dutch often uses the present tense for the future.",
       "newWords": []
     },
     {
       "id": "c172",
-      "nl": "Zij drinken thee terwijl wij eten.",
-      "en": "They drink tea while we eat.",
-      "tip": "After 'terwijl' the verb goes to the end.",
+      "nl": "Komt zij uit België?",
+      "en": "Is she from Belgium?",
+      "tip": "'Komen uit' means 'to come from'.",
       "newWords": []
     },
     {
       "id": "c173",
-      "nl": "Wij eten kaas, maar zij eten vlees.",
-      "en": "We eat cheese, but they eat meat.",
+      "nl": "Ik kom uit Nederland.",
+      "en": "I come from the Netherlands.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c174",
-      "nl": "Wij lopen wanneer zij met de trein gaan.",
-      "en": "We walk when they go by train.",
-      "tip": "After 'wanneer' in a clause, the verb goes to the end.",
+      "nl": "Komen jullie om acht uur?",
+      "en": "Are you (all) coming at eight o'clock?",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c175",
-      "nl": "Wij worden blij wanneer zij antwoorden.",
-      "en": "We get happy when they answer.",
+      "nl": "Wij wonen in Nederland.",
+      "en": "We live in the Netherlands.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c176",
-      "nl": "Zij gaan met de fiets omdat wij lopen.",
-      "en": "They go by bike because we walk.",
-      "tip": "",
+      "nl": "Waar wonen jullie?",
+      "en": "Where do you (all) live?",
+      "tip": "'Wonen' means 'to live' in a place.",
       "newWords": []
     },
     {
       "id": "c177",
-      "nl": "Jullie gaan met de bus, maar wij gaan met de tram.",
-      "en": "You (all) go by bus, but we go by tram.",
+      "nl": "Wij werken in het ziekenhuis.",
+      "en": "We work in the hospital.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c178",
-      "nl": "Misschien lopen zij daar.",
-      "en": "Maybe they walk there.",
-      "tip": "\"misschien\" at the start puts the verb second.",
+      "nl": "De kinderen leren Engels.",
+      "en": "The children learn English.",
+      "tip": "",
       "newWords": []
     },
     {
       "id": "c179",
-      "nl": "Morgen lopen wij links.",
-      "en": "Tomorrow we walk left.",
+      "nl": "Wij gaan naar de supermarkt.",
+      "en": "We are going to the supermarket.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c180",
-      "nl": "Daarom antwoorden wij niet.",
-      "en": "That is why we do not answer.",
-      "tip": "",
+      "nl": "Gaan jullie met de trein?",
+      "en": "Are you (all) going by train?",
+      "tip": "'Met de trein' means 'by train'.",
       "newWords": []
     },
     {
       "id": "c181",
-      "nl": "De dokter en de leraar gaan met de auto.",
-      "en": "The doctor and the teacher go by car.",
+      "nl": "Ze gaan met de fiets naar school.",
+      "en": "They go to school by bike.",
       "tip": "",
       "newWords": []
     },
     {
       "id": "c182",
-      "nl": "De jongen en het meisje worden blij.",
-      "en": "The boy and the girl get happy.",
-      "tip": "",
+      "nl": "Hoe gaat het met je moeder?",
+      "en": "How is your mother doing?",
+      "tip": "'Hoe gaat het met...?' asks how someone is.",
       "newWords": []
     },
     {
       "id": "c183",
-      "nl": "Wij vragen of zij gaan eten.",
-      "en": "We ask whether they are going to eat.",
-      "tip": "\"of\" in a clause sends the verb to the end.",
+      "nl": "Kennen jullie de leraar?",
+      "en": "Do you (all) know the teacher?",
+      "tip": "'Kennen' is to know a person. 'Weten' is to know a fact.",
       "newWords": []
     },
     {
       "id": "c184",
-      "nl": "Waar lopen zij, links of rechts?",
-      "en": "Where are they walking, left or right?",
+      "nl": "Wij kennen de bakker.",
+      "en": "We know the baker.",
       "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c185",
+      "nl": "Zij geven de kinderen een boek.",
+      "en": "They give the children a book.",
+      "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c186",
+      "nl": "Wij maken een pannenkoek.",
+      "en": "We are making a pancake.",
+      "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c187",
+      "nl": "Weten jullie het antwoord?",
+      "en": "Do you (all) know the answer?",
+      "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c188",
+      "nl": "Wij wachten op de bus.",
+      "en": "We are waiting for the bus.",
+      "tip": "'Wachten op' means 'to wait for'.",
+      "newWords": []
+    },
+    {
+      "id": "c189",
+      "nl": "Zij kopen groente in de supermarkt.",
+      "en": "They buy vegetables in the supermarket.",
+      "tip": "",
+      "newWords": []
+    },
+    {
+      "id": "c190",
+      "nl": "Wij roken niet.",
+      "en": "We don't smoke.",
+      "tip": "'Niet' comes after the verb.",
+      "newWords": []
+    },
+    {
+      "id": "c191",
+      "nl": "Misschien komt hij morgen.",
+      "en": "Maybe he is coming tomorrow.",
+      "tip": "Verb second: after 'misschien' the verb comes before the subject.",
+      "newWords": []
+    },
+    {
+      "id": "c192",
+      "nl": "Soms eet ik vis.",
+      "en": "Sometimes I eat fish.",
+      "tip": "Verb second: after 'soms' the verb comes before the subject.",
+      "newWords": []
+    },
+    {
+      "id": "c193",
+      "nl": "Ik eet vis, omdat het lekker is.",
+      "en": "I eat fish, because it is tasty.",
+      "tip": "After 'omdat' the verb goes to the end.",
+      "newWords": []
+    },
+    {
+      "id": "c194",
+      "nl": "Zij is blij, want haar hond is hier.",
+      "en": "She is happy, because her dog is here.",
+      "tip": "'Want' and 'omdat' both mean 'because'. Only 'omdat' sends the verb to the end.",
+      "newWords": []
+    },
+    {
+      "id": "c195",
+      "nl": "Ik heb dorst, dus drink ik water.",
+      "en": "I am thirsty, so I drink water.",
+      "tip": "After 'dus' the verb often comes before the subject.",
+      "newWords": []
+    },
+    {
+      "id": "c196",
+      "nl": "Hij leest, terwijl zij kookt.",
+      "en": "He reads while she cooks.",
+      "tip": "After 'terwijl' the verb goes to the end.",
+      "newWords": []
+    },
+    {
+      "id": "c197",
+      "nl": "Wij zijn wel blij.",
+      "en": "We are happy.",
+      "tip": "'Wel' confirms: it stresses that something is true.",
       "newWords": []
     }
   ]

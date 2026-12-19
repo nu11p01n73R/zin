@@ -1,6 +1,6 @@
 ---
 name: build-sentences
-description: Build the Dutch sentence pool for Zin. Reads words.csv (Anki export), writes 150–200 very simple Dutch sentences that use only known words to public/sentences.json and checks them. Use when the owner asks to build, rebuild or update the sentences or cards.
+description: Build the Dutch sentence pool for Zin. Reads words.csv (the word list), writes 150–200 very simple Dutch sentences that use only known words to public/sentences.json and checks them. Use when the owner asks to build, rebuild or update the sentences or cards.
 ---
 
 # Build sentences
@@ -11,7 +11,8 @@ Make simple Dutch flashcard sentences that use **only** the words in `words.csv`
 
 1. Read `words.csv` with a real CSV parser (values can contain quotes and commas).
    - There is no header row. Column 1 is **Dutch**. Column 2 is **English**.
-   - Count all rows. This is `wordCount`.
+   - The words come from more than one source, so the same word can appear more than once. Two rows are the same word when their Dutch values match after decoding HTML entities, lowercasing and trimming. Keep one.
+   - Count the words left. This is `wordCount`.
 2. For each Dutch value:
    1. Decode HTML entities (`&amp;` → `&`). Lowercase it.
    2. Split it into tokens on spaces, commas and `&`.
@@ -98,7 +99,7 @@ Check each card. Fix or replace the cards that fail. Check again. Stop after 5 r
 3. `nl` is unique in the pool (compare lowercase, without punctuation).
 4. `id` is unique.
 5. The pool has 150–200 cards.
-6. `wordCount` is the same as the number of rows in `words.csv`.
+6. `wordCount` is the same as the number of unique words in `words.csv` (step 1).
 7. All fields are present and have the correct type.
 
 You can write a short script to do this check. Put it in the scratchpad, not in the repository.
