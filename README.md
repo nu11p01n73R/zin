@@ -2,7 +2,7 @@
 
 Practice Dutch through sentences.
 
-Learn words in Anki. Practice using them here. An LLM writes 150–200
+Learn words in Anki and Duolingo. Practice using them here. An LLM writes 150–200
 short sentences that use only the words you know. Each session shows
 25 random cards.
 
@@ -14,10 +14,13 @@ Node 22+.
 
 ## Update cards
 
-1. Export Anki words to `words.csv`. Header `want,because`: Dutch, English.
-2. Run `/build-sentences` in Claude Code.
-3. `npm run build && npm run preview` to check.
-4. Commit and push `main`. CI tests, builds and deploys.
+1. Export Anki words to `words.csv`. No header row: Dutch, English.
+2. Export Duolingo words with `python3 scripts/Duolingo/duolingo_words.py`
+   (setup in the script's docstring), then append them:
+   `cat duolingo.csv >> words.csv`. Duplicates are fine.
+3. Run `/build-sentences` in Claude Code.
+4. `npm run build && npm run preview` to check.
+5. Commit and push `main`. CI tests, builds and deploys.
 
 ## Dev
 
